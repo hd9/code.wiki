@@ -78,3 +78,6 @@ string myHtml = Uri.UnescapeDataString(HtmlCodeHiddenField.Value);
 ```
 
 If you want to read more about this subject, read [this article](http://stackoverflow.com/questions/81991/a-potentially-dangerous-request-form-value-was-detected-from-the-client) from Stack Overflow.
+
+## Thanks!
+And don't forget to visit my blog at [blog.hildenco.com](https://blog.hildenco.com).
